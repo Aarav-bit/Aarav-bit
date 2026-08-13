@@ -1,18 +1,134 @@
-# 💫 About Me:
-👋 Hey, I'm Aarav – a developer who loves turning imagination into innovation.<br>🤖 Currently exploring AI agents and crafting experiences through full-stack development.<br>🎧 Also a big fan of vibe coding – music on, focus locked, ideas flowing.<br>🛠️ I build efficiently, learn endlessly, and collaborate openly.<br>🚀 Let’s create something awesome.<br>📫 Reach me at: aaravsrivastava1307@gmail.com<br><br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/wordmark?username=aarav-bit&theme=aurora&label=Aarav+Srivastava&mode=light" />
+    <img src="https://www.gitskins.com/api/section/wordmark?username=aarav-bit&theme=aurora&label=Aarav+Srivastava" width="100%" alt="Aarav Srivastava" />
+  </picture>
+</p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=aarav-bit&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/hero?username=aarav-bit&theme=aurora&mode=dark" width="100%" alt="Aarav Srivastava — profile" />
+  </picture>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Honestly_aarav13) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/u/Aarav_srivastava) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Aaravsri1307) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aaravsrivastava1307@gmail.com) 
+<h3 align="center">Building AI-first software, automation systems, and startup products.</h3>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Aarav-bit&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Aarav-bit&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aarav-bit&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  BTech CSE @ GLA University • Founder at <b>GladStudio</b> • Exploring AI agents, full-stack applications, and intelligent automation.
+</p>
+
+<p align="center">
+  <a href="https://github.com/aarav-bit">GitHub</a> •
+  <a href="https://gladstudio.net">GladStudio</a> •
+  <a href="mailto:aarav@example.com">Email</a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Aarav-bit&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Current Focus
+
+* AI automation systems for businesses
+* Full-stack TypeScript products
+* Agentic workflows and autonomous tools
+* Hackathon-ready startup MVPs
+* Scalable web and mobile applications
+
+---
+
+## Highlights
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=aarav-bit&theme=aurora&items=TypeScript%3A%3A13+public+repositories%7CFluxCred%3A%3AAGENTIC+ESCROW+is+a+high-performance%2C+autonomo%7CImpact%3A%3A5+stars+%C2%B7+55+active+days&mode=light" />
+    <img src="https://www.gitskins.com/api/section/highlights?username=aarav-bit&theme=aurora&items=TypeScript%3A%3A13+public+repositories%7CFluxCred%3A%3AAGENTIC+ESCROW+is+a+high-performance%2C+autonomo%7CImpact%3A%3A5+stars+%C2%B7+55+active+days" width="100%" alt="Highlights" />
+  </picture>
+</p>
+
+---
+
+## Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aarav-bit&theme=aurora&style=jet&mode=light" />
+    <img src="https://www.gitskins.com/api/section/heatmap?username=aarav-bit&theme=aurora&style=jet&mode=dark" width="100%" alt="GitHub contribution graph" />
+  </picture>
+</p>
+
+---
+
+## GitHub Metrics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aarav-bit&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stats?username=aarav-bit&theme=aurora" width="100%" alt="GitHub stats" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aarav-bit&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stack?username=aarav-bit&theme=aurora" width="100%" alt="Technology stack" />
+  </picture>
+</p>
+
+---
+
+## Tech Stack
+
+**Languages**
+TypeScript • JavaScript • Python • Java • C++
+
+**Frontend**
+React • Vite • Tailwind CSS • HTML • CSS
+
+**Backend**
+Node.js • Express • FastAPI • REST APIs
+
+**AI & Automation**
+OpenAI • Gemini • Groq • Hugging Face • n8n • Pipedream
+
+**Database & Cloud**
+MongoDB • SQLite • Firebase • Vercel • Render
+
+---
+
+## Featured Projects
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aarav-bit&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/projects?username=aarav-bit&theme=aurora" width="100%" alt="Featured projects" />
+  </picture>
+</p>
+
+---
+
+## Profile Scan
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/system-scan?username=aarav-bit&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/system-scan?username=aarav-bit&theme=aurora" width="100%" alt="ASCII profile scan" />
+  </picture>
+</p>
+
+---
+
+## Let’s Build
+
+I enjoy collaborating on **AI products, automation tools, developer platforms, and startup ideas**. If you’re building something ambitious, feel free to reach out.
+
+<p align="center">
+  <a href="https://github.com/aarav-bit">GitHub</a> •
+  <a href="https://gladstudio.net">GladStudio</a> •
+  <a href="mailto:aarav@example.com">Email</a>
+</p>
+
+---
+
+<p align="center">
+  <sub>Aarav Srivastava · every panel is a live GitHub image powered by <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+</p>
