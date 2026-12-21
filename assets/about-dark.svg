@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="164" viewBox="0 0 900 164" role="img" aria-label="About Aarav Srivastava">
+  <defs>
+    <linearGradient id="about-dark-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect x="1" y="1" width="286" height="162" rx="14" fill="#0D1424" stroke="#1E3254" stroke-width="1.2"/>
+    <rect x="22" y="1" width="52" height="3" rx="1.5" fill="#38BDF8"/>
+    <text x="22" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#38BDF8">// ABOUT</text>
+    <text x="22" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F1F5F9">Builder &amp; Student</text>
+    <text x="22" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">Turning imagination into fast,</text><text x="22" y="117" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">useful products. Music on, focus</text><text x="22" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">locked, code shipping.</text>
+  </g><g>
+    <rect x="307" y="1" width="286" height="162" rx="14" fill="#0D1424" stroke="#1E3254" stroke-width="1.2"/>
+    <rect x="328" y="1" width="52" height="3" rx="1.5" fill="#F59E0B"/>
+    <text x="328" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#F59E0B">// CURRENTLY</text>
+    <text x="328" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F1F5F9">Exploring AI Agents</text>
+    <text x="328" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">Shipping FluxCred &amp; Field_shift</text><text x="328" y="117" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">while diving deeper into LLMs and</text><text x="328" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">multi-agent workflows.</text>
+  </g><g>
+    <rect x="613" y="1" width="286" height="162" rx="14" fill="#0D1424" stroke="#1E3254" stroke-width="1.2"/>
+    <rect x="634" y="1" width="52" height="3" rx="1.5" fill="#34D399"/>
+    <text x="634" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#34D399">// APPROACH</text>
+    <text x="634" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F1F5F9">Vibe Coding + Craft</text>
+    <text x="634" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">Python &amp; TypeScript first, Jupyter</text><text x="634" y="117" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">for ML experiments, always picking</text><text x="634" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#8FA1B8">up the next tool.</text>
+  </g>
+</svg>

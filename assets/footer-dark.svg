@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img" aria-label="Let's build something together">
+  <defs>
+    <linearGradient id="footer-dark-b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.8"/>
+    </linearGradient>
+    <radialGradient id="footer-dark-g" cx="85%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .footer-dark-p { animation: footer-dark-p 2.2s ease-in-out infinite; }
+      @keyframes footer-dark-p {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="102" rx="16" fill="#0D1424" stroke="url(#footer-dark-b)" stroke-width="1.3"/>
+  <rect x="1" y="1" width="898" height="102" rx="16" fill="url(#footer-dark-g)"/>
+
+  <text x="32" y="36" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#F59E0B">// LET&apos;S BUILD NEXT</text>
+  <text x="32" y="65" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#F1F5F9">Open to internships, collabs &amp; ambitious builds.</text>
+  <text x="32" y="85" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B">Custom profile skin · zero third-party watermarks · auto-synced via GitHub Actions</text>
+
+  <rect x="652" y="34" width="216" height="36" rx="18" fill="#111F38" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <circle class="footer-dark-p" cx="674" cy="52" r="4" fill="#34D399"/>
+  <text x="768" y="56" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" text-anchor="middle">github.com/Aarav-bit</text>
+</svg>

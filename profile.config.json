@@ -1,0 +1,115 @@
+{
+  "username": "Aarav-bit",
+  "display_name": "Aarav Srivastava",
+  "role": "Frontend & Full-Stack · Python · AI Agents",
+  "tagline": "Student crafting products with Python, TypeScript & vibe coding — learning every new tech.",
+  "status": "OPEN TO COLLAB · BUILDING IN PUBLIC",
+  "terminal": {
+    "user": "aarav-bit",
+    "focus": "Full-Stack + AI Agents",
+    "mode": "vibe_coding --music",
+    "status": "shipping daily"
+  },
+  "about": [
+    {
+      "label": "// ABOUT",
+      "title": "Builder & Student",
+      "body": "Turning imagination into fast, useful products. Music on, focus locked, code shipping.",
+      "accent": "cyan"
+    },
+    {
+      "label": "// CURRENTLY",
+      "title": "Exploring AI Agents",
+      "body": "Shipping FluxCred & Field_shift while diving deeper into LLMs and multi-agent workflows.",
+      "accent": "amber"
+    },
+    {
+      "label": "// APPROACH",
+      "title": "Vibe Coding + Craft",
+      "body": "Python & TypeScript first, Jupyter for ML experiments, always picking up the next tool.",
+      "accent": "emerald"
+    }
+  ],
+  "featured_repos": [
+    {
+      "name": "FluxCred",
+      "tag": "AGENTIC ESCROW",
+      "description": "Autonomous QA and virtual escrow protocol using AI agents to verify gig deliverables and automate trusted instant payouts.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": false
+    },
+    {
+      "name": "PostGenius",
+      "tag": "ANDROID · LLM",
+      "description": "Android app that turns photos into platform-tailored social posts in seconds using Llama 3.3 70B via Groq.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": false
+    },
+    {
+      "name": "PROCOVATE",
+      "tag": "AI PLATFORM",
+      "description": "AI-powered platform to discover, recommend, and collaborate on tech projects with NLP smart search and Innovators Hub.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": true
+    },
+    {
+      "name": "Authrix",
+      "tag": "DEEPFAKE AI",
+      "description": "Real-time video and audio deepfake authentication platform powered by multi-agent architecture and transformer models.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "is_fork": false
+    }
+  ],
+  "tools": [
+    {
+      "group": "LANGUAGES",
+      "items": ["TypeScript", "Python", "JavaScript", "HTML / CSS"]
+    },
+    {
+      "group": "AI & DATA",
+      "items": ["LLMs", "AI Agents", "Groq", "Jupyter", "scikit-learn"]
+    },
+    {
+      "group": "BUILD & SHIP",
+      "items": ["React", "Next.js", "Node.js", "Android", "Git"]
+    }
+  ],
+  "socials": [
+    {
+      "slug": "github",
+      "label": "GitHub",
+      "handle": "@Aarav-bit",
+      "url": "https://github.com/Aarav-bit",
+      "accent": "cyan"
+    },
+    {
+      "slug": "email",
+      "label": "Email",
+      "handle": "Send Mail",
+      "url": "mailto:aaravsrivastava1307@gmail.com",
+      "accent": "amber"
+    },
+    {
+      "slug": "linkedin",
+      "label": "LinkedIn",
+      "handle": "aarav-srivastava",
+      "url": "https://www.linkedin.com/in/aarav-srivastava-98b126219",
+      "accent": "blue"
+    },
+    {
+      "slug": "portfolio",
+      "label": "Portfolio",
+      "handle": "aaravsri.xyz",
+      "url": "https://aaravsri.xyz",
+      "accent": "emerald"
+    }
+  ]
+}

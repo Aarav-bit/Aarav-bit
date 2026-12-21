@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Aarav Srivastava GitHub profile hero">
+  <defs>
+    <linearGradient id="hero-light-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="hero-light-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="68%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <radialGradient id="hero-light-glow1" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-light-glow2" cx="88%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="hero-light-clip">
+      <rect x="1" y="1" width="898" height="248" rx="18"/>
+    </clipPath>
+    <style>
+      .hero-light-pulse { animation: hero-light-pulse 2.2s ease-in-out infinite; }
+      .hero-light-blink { animation: hero-light-blink 1.05s steps(2, start) infinite; }
+      .hero-light-sweep { animation: hero-light-sweep 6.5s ease-in-out infinite; }
+      @keyframes hero-light-pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes hero-light-blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes hero-light-sweep {
+        0% { transform: translateX(-220px); opacity: 0; }
+        15% { opacity: 0.9; }
+        85% { opacity: 0.9; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hero-light-clip)">
+    <rect width="900" height="250" fill="#FFFFFF"/>
+    <line x1="45" y1="0" x2="45" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="90" y1="0" x2="90" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="135" y1="0" x2="135" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="180" y1="0" x2="180" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="225" y1="0" x2="225" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="270" y1="0" x2="270" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="315" y1="0" x2="315" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="360" y1="0" x2="360" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="405" y1="0" x2="405" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="450" y1="0" x2="450" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="495" y1="0" x2="495" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="540" y1="0" x2="540" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="585" y1="0" x2="585" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="630" y1="0" x2="630" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="675" y1="0" x2="675" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="720" y1="0" x2="720" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="765" y1="0" x2="765" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="810" y1="0" x2="810" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="855" y1="0" x2="855" y2="250" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="0" y1="42" x2="900" y2="42" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="0" y1="84" x2="900" y2="84" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="0" y1="126" x2="900" y2="126" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="0" y1="168" x2="900" y2="168" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/><line x1="0" y1="210" x2="900" y2="210" stroke="#E2E8F0" stroke-width="0.7" opacity="0.55"/>
+    <rect width="900" height="250" fill="url(#hero-light-glow1)"/>
+    <rect width="900" height="250" fill="url(#hero-light-glow2)"/>
+    <!-- Animated top accent sweep -->
+    <rect class="hero-light-sweep" x="0" y="0" width="220" height="3" fill="url(#hero-light-border)"/>
+  </g>
+
+  <rect x="1" y="1" width="898" height="248" rx="18" fill="none" stroke="url(#hero-light-border)" stroke-width="1.5"/>
+
+  <!-- Status pill -->
+  <rect x="40" y="28" width="300" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <circle class="hero-light-pulse" cx="55" cy="40" r="4" fill="#059669"/>
+  <text x="67" y="44" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.8" fill="#059669">OPEN TO COLLAB · BUILDING IN PUBLIC</text>
+
+  <!-- Main Heading -->
+  <text x="40" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="url(#hero-light-title)">Aarav Srivastava</text>
+
+  <!-- Role line -->
+  <text x="40" y="133" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#0284C7">&gt; Frontend &amp; Full-Stack · Python · AI Agents</text>
+
+  <!-- Tagline -->
+  <text x="40" y="161" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#475569">Student crafting products with Python, TypeScript &amp;</text><text x="40" y="180" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#475569">vibe coding — learning every new tech.</text>
+
+  <!-- Chips -->
+  <rect x="40.0" y="200" width="94.0" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="87.0" y="216" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">TypeScript</text><rect x="142.0" y="200" width="65.2" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="174.6" y="216" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">Python</text><rect x="215.2" y="200" width="86.8" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="258.6" y="216" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">AI Agents</text><rect x="310.0" y="200" width="72.4" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="346.2" y="216" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#334155" text-anchor="middle">Jupyter</text>
+
+  <!-- Right mini terminal HUD -->
+  <g transform="translate(574, 34)">
+    <rect width="286" height="184" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect width="286" height="32" rx="14" fill="#F1F5F9"/>
+    <rect x="0" y="18" width="286" height="14" fill="#F1F5F9"/>
+    <line x1="0" y1="32" x2="286" y2="32" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="18" cy="16" r="4.5" fill="#D97706"/>
+    <circle cx="34" cy="16" r="4.5" fill="#0284C7"/>
+    <circle cx="50" cy="16" r="4.5" fill="#059669"/>
+    <text x="150" y="20" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748B" text-anchor="middle">aarav@github:~</text>
+
+    <text x="18" y="59" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">$</text>
+    <text x="32" y="59" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#0284C7">whoami</text>
+    <text x="18" y="77" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#0F172A">aarav-bit</text>
+
+    <text x="18" y="102" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">$</text>
+    <text x="32" y="102" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#0284C7">focus</text>
+    <text x="18" y="120" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#B45309">Full-Stack + AI Agents</text>
+
+    <text x="18" y="145" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">$</text>
+    <text x="32" y="145" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#0284C7">mode</text>
+    <text x="18" y="163" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#059669">vibe_coding --music</text>
+    <rect class="hero-light-blink" x="158" y="152" width="7" height="13" rx="1" fill="#D97706"/>
+  </g>
+</svg>
