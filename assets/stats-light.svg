@@ -8,11 +8,11 @@
   </defs>
   <rect x="1" y="1" width="898" height="176" rx="16" fill="#FFFFFF" stroke="url(#stats-light-b)" stroke-width="1.3"/>
   <text x="24" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#0284C7">// TELEMETRY &amp; SIGNAL</text>
-  <text x="876" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#64748B" text-anchor="end">AUTO-SYNC READY · Dec 21, 2026</text>
+  <text x="876" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#64748B" text-anchor="end">LIVE SYNC · Dec 21, 2026</text>
   <g>
     <rect x="24" y="52" width="201" height="106" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
     <text x="42" y="76" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748B">PUBLIC REPOS</text>
-    <text x="42" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#0284C7">27</text>
+    <text x="42" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#0284C7">17</text>
     <rect x="42" y="128" width="165" height="4" rx="2" fill="#E2E8F0"/>
     <rect x="42" y="128" width="128" height="4" rx="2" fill="#0284C7"/>
     <text x="42" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">active repositories</text>
@@ -26,16 +26,16 @@
   </g><g>
     <rect x="458" y="52" width="201" height="106" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
     <text x="476" y="76" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748B">CONTRIBUTIONS</text>
-    <text x="476" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#059669">259</text>
+    <text x="476" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#059669">260</text>
     <rect x="476" y="128" width="165" height="4" rx="2" fill="#E2E8F0"/>
     <rect x="476" y="128" width="145" height="4" rx="2" fill="#059669"/>
     <text x="476" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">in the last year</text>
   </g><g>
     <rect x="675" y="52" width="201" height="106" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
     <text x="693" y="76" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748B">ACTIVE DAYS</text>
-    <text x="693" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#4F46E5">98</text>
+    <text x="693" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#4F46E5">96</text>
     <rect x="693" y="128" width="165" height="4" rx="2" fill="#E2E8F0"/>
     <rect x="693" y="128" width="118" height="4" rx="2" fill="#4F46E5"/>
-    <text x="693" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">longest streak: 9d</text>
+    <text x="693" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">longest streak: 30d</text>
   </g>
 </svg>
