@@ -8,7 +8,7 @@
   </defs>
   <rect x="1" y="1" width="898" height="176" rx="16" fill="#FFFFFF" stroke="url(#stats-light-b)" stroke-width="1.3"/>
   <text x="24" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#0284C7">// TELEMETRY &amp; SIGNAL</text>
-  <text x="876" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#64748B" text-anchor="end">LIVE SYNC · Dec 23, 2026</text>
+  <text x="876" y="34" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#64748B" text-anchor="end">LIVE SYNC · Dec 24, 2026</text>
   <g>
     <rect x="24" y="52" width="201" height="106" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
     <text x="42" y="76" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#64748B">PUBLIC REPOS</text>
